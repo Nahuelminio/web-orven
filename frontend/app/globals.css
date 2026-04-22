@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-zinc-900 antialiased;
+  }
+
+  * {
+    @apply border-zinc-200;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-zinc-900 hover:bg-zinc-700 text-white text-sm font-medium tracking-widest uppercase py-4 px-8 transition-colors duration-300 disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply border border-zinc-900 hover:bg-zinc-900 hover:text-white text-zinc-900 text-sm font-medium tracking-widest uppercase py-4 px-8 transition-all duration-300;
+  }
+
+  .section-label {
+    @apply text-xs font-medium tracking-[0.2em] uppercase text-zinc-400;
+  }
+}

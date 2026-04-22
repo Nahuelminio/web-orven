@@ -1,0 +1,24 @@
+{
+  "name": "tienda-relojes-backend",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "medusa build",
+    "start": "medusa start",
+    "dev": "medusa develop",
+    "migrate": "medusa db:migrate"
+  },
+  "dependencies": {
+    "@medusajs/admin-sdk": "^2.13.6",
+    "@medusajs/framework": "^2.8.0",
+    "@medusajs/medusa": "^2.8.0",
+    "@medusajs/types": "^2.8.0",
+    "@medusajs/utils": "^2.8.0",
+    "mercadopago": "^2.0.15"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
